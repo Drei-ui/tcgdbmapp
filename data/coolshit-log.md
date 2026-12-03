@@ -1,5 +1,6 @@
 # Cool Shit NZ Monitor — Run Log
 
+- **2026-12-03T10:22:39.064Z** · 138 products · 0 change(s)
 - **2026-12-02T08:23:31.568Z** · 138 products · 0 change(s)
 - **2026-12-01T10:57:22.243Z** · 138 products · 0 change(s)
 - **2026-11-30T22:19:27.847Z** · 138 products · 0 change(s)
@@ -199,4 +200,3 @@
 - **2026-10-17T16:19:37.865Z** · 128 products · 0 change(s)
 - **2026-10-17T13:07:38.951Z** · 128 products · 0 change(s)
 - **2026-10-17T09:33:07.320Z** · 128 products · 0 change(s)
-- **2026-10-17T05:27:33.800Z** · 128 products · 0 change(s)
