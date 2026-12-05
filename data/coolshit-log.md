@@ -1,5 +1,6 @@
 # Cool Shit NZ Monitor — Run Log
 
+- **2026-12-05T12:40:44.982Z** · 139 products · 0 change(s)
 - **2026-12-05T03:51:37.340Z** · 139 products · 0 change(s)
 - **2026-12-04T22:46:55.674Z** · 139 products · 1 change(s) — sold-out→active: Pokémon TCG: Mini Portfolio • email FAILED (RESEND_API_KEY env var is not set)
 - **2026-12-04T15:52:56.791Z** · 138 products · 0 change(s)
@@ -199,4 +200,3 @@
 - **2026-10-18T04:41:24.187Z** · 128 products · 0 change(s)
 - **2026-10-18T00:18:45.528Z** · 128 products · 0 change(s)
 - **2026-10-17T22:42:13.512Z** · 128 products · 0 change(s)
-- **2026-10-17T20:52:21.408Z** · 128 products · 0 change(s)
