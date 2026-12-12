@@ -1,5 +1,6 @@
 # Cool Shit NZ Monitor — Run Log
 
+- **2026-12-12T06:50:26.738Z** · 139 products · 2 change(s) — coming-soon→active: Pokémon TCG: Valentine’s Box (PRE-ORDER); coming-soon→active: Pokémon TCG: Pokémon Day 2027 Collection (PRE-ORDER) • email FAILED (RESEND_API_KEY env var is not set)
 - **2026-12-11T13:56:05.689Z** · 139 products · 0 change(s)
 - **2026-12-10T23:59:52.774Z** · 139 products · 0 change(s)
 - **2026-12-10T07:09:02.884Z** · 139 products · 0 change(s)
@@ -199,4 +200,3 @@
 - **2026-10-20T14:38:51.828Z** · 128 products · 0 change(s)
 - **2026-10-20T09:58:50.076Z** · 128 products · 0 change(s)
 - **2026-10-20T05:10:07.197Z** · 128 products · 0 change(s)
-- **2026-10-20T00:32:37.818Z** · 128 products · 0 change(s)
