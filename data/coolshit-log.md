@@ -1,5 +1,6 @@
 # Cool Shit NZ Monitor — Run Log
 
+- **2026-12-23T15:15:34.038Z** · 138 products · 0 change(s)
 - **2026-12-23T07:54:07.133Z** · 138 products · 4 change(s) — coming-soon→active: Pokémon TCG: Mega Evolution - Flowing Fists Booster Box (PRE-ORDER); coming-soon→active: Pokémon TCG: Mega Evolution - Flowing Fists Booster Bundle (PRE-ORDER); coming-soon→active: Pokémon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (PRE-ORDER); coming-soon→active:    Pokémon TCG: Mega Evolution - Flowing Fists Three-Booster Blister (PRE-ORDER) • email FAILED (RESEND_API_KEY env var is not set)
 - **2026-12-23T01:48:57.914Z** · 138 products · 0 change(s)
 - **2026-12-22T21:53:27.559Z** · 138 products · 0 change(s)
@@ -199,4 +200,3 @@
 - **2026-10-26T21:35:31.963Z** · 128 products · 0 change(s)
 - **2026-10-26T17:06:41.209Z** · 128 products · 0 change(s)
 - **2026-10-26T10:58:44.974Z** · 128 products · 0 change(s)
-- **2026-10-26T05:06:32.206Z** · 128 products · 0 change(s)
