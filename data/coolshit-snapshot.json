@@ -912,7 +912,7 @@
   "122208240": {
     "id": 122208240,
     "name": "Pokémon TCG: Pokémon Day 2027 Collection (PRE-ORDER)",
-    "status": "active",
+    "status": "sold-out",
     "url": "/product/POKEMONDAY",
     "price": 45
   },
@@ -935,14 +935,14 @@
     "name": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Box (PRE-ORDER)",
     "status": "active",
     "url": "/product/FLOWINGFISTSBOOSTERBOX",
-    "price": 349.99
+    "price": 299
   },
   "122325102": {
     "id": 122325102,
     "name": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Bundle (PRE-ORDER)",
     "status": "active",
     "url": "/product/FLOWINGFISTSBOOSTERBUNDLE",
-    "price": 59.99
+    "price": 55
   },
   "122325141": {
     "id": 122325141,
@@ -956,7 +956,7 @@
     "name": "   Pokémon TCG: Mega Evolution - Flowing Fists Three-Booster Blister (PRE-ORDER)",
     "status": "active",
     "url": "/product/copy-of-pok%C3%A9mon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order",
-    "price": 29.99
+    "price": 25
   },
   "122601993": {
     "id": 122601993,
